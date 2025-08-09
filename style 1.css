@@ -1,0 +1,124 @@
+body {
+    font-family: sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 200px;
+    height: 250px; /* Rasmlar uchun joy qoldirish */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Elementlar orasini teng taqsimlash */
+    align-items: center; /* Elementlarni gorizontal markazga tekislash */
+    padding: 15px;
+    box-sizing: border-box;
+    position: relative;
+    overflow: hidden;
+}
+
+.badge {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    z-index: 10;
+}
+
+.image-container {
+    width: 100%; /* Konteynerning to'liq kengligi */
+    height: 120px; /* Rasm uchun aniq balandlik */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px; /* Badge dan pastda boshlanishi uchun */
+    overflow: hidden; /* Rasmlar toshib chiqmasligi uchun */
+}
+
+.product-image {
+    max-width: 100%; /* Rasm konteynerga sig'sin */
+    max-height: 100%; /* Rasm konteynerga sig'sin */
+    object-fit: contain; /* Rasmni to'g'ri o'lchamda saqlash, buzmasdan */
+    display: block; /* Ba'zi rasmlar uchun pastki bo'shliqni yo'qotadi */
+}
+
+.content {
+    width: 100%;
+    text-align: left;
+    margin-top: auto; /* Kontentni pastga itarish */
+    padding-top: 10px; /* Rasm va kontent orasidagi bo'sh joy */
+}
+
+.content p {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.content .price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e74c3c;
+    margin-top: 5px;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 90%;
+        max-width: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        height: 220px;
+    }
+    .image-container {
+        height: 100px; /* Kichik ekranlarda rasm balandligini kamaytirish */
+    }
+    .content .price {
+        font-size: 16px;
+    }
+}
+
+
+
+
+.gul {
+    
+    
+}
+
+
